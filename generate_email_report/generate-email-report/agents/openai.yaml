@@ -1,0 +1,4 @@
+interface:
+  display_name: "Generate Email Report"
+  short_description: "Refresh Excel weekly reports and prepare formatted email sends."
+  default_prompt: "Refresh an existing Excel weekly report from configured web or local data sources, replace placeholders while preserving workbook formatting, then prepare or send the report email with recipients, CC, subject, and body."
